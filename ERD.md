@@ -1,1 +1,1 @@
-![Image](ERD.png)
+![Image](ghdata/ERD.png)
